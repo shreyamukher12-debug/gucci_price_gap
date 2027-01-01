@@ -1,5 +1,5 @@
 # The Gucci Price Gap: Who does it really reward?
-# By Shreya Mukherjee, 2026
+**By Shreya Mukherjee, 2026**
 
 South Korea charges about 20% more than Europe for the same Gucci products, but Korean taxes cancel that gap for resellers who declare their goods.
 
